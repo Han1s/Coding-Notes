@@ -1,4 +1,7 @@
 
+To check
+- **Claude Design**
+
 you can accomplish a lot by just talking to it
 
 ## Notes
@@ -66,7 +69,19 @@ you can accomplish a lot by just talking to it
 	- e.g. can create a **code reviewer**, etc.
 	- subagents use a lot of tokens
 	- subagents eventually go back to your conversation
+- useful for when you need to separate a context a bit
 
 ## Agent Teams
 - the main thread runs multiple agents that communicate with each other
 - most of the time agent is probably enough
+
+## Plugins
+- can bundle skills, agents, hooks, MCP servers across projects and teams
+- if you need something to be enforced you probably need a hook. In a skill it won't be enforced.
+
+
+## MCP (Model Context Protocol)
+- protocol that lets the model reach outside of its repo and interact with stuff
+
+## Cowork
+- you can use it to replace Siri or something similiar
