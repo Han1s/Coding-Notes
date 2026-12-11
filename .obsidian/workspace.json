@@ -27,144 +27,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Learn React.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Learn React"
-            }
-          },
-          {
-            "id": "c42457fdbd07859a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Learn React.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Learn React"
-            }
-          },
-          {
-            "id": "d56d0539fa5fea95",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Docs/Tanstack Start.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Tanstack Start"
-            }
-          },
-          {
-            "id": "a203fb3b9324e346",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/The last algorithms course you'll need/Introduction.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Introduction"
-            }
-          },
-          {
-            "id": "16e47b72649f3e3b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/Next.js Fundamentals/Next.js Fundamentals.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Next.js Fundamentals"
-            }
-          },
-          {
-            "id": "2faa39d95802994d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/Javascript the Hard Parts, v3/Callbacks & Higher order functions.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Callbacks & Higher order functions"
-            }
-          },
-          {
-            "id": "cc954dc908e5b178",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/Claude Code/Claude Code.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Claude Code"
-            }
-          },
-          {
-            "id": "dfa78e3dfed0f19f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/Fullstack for frontend developers V3/10.Realtime & Databases.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "10.Realtime & Databases"
-            }
-          },
-          {
-            "id": "6c81c6b21ac64bb7",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.0"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.0"
-            }
-          },
-          {
-            "id": "2495041e06242a74",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FrontEnd masters/Claude Code/Claude Code.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Claude Code"
-            }
-          },
-          {
-            "id": "bf56708671e5e0e5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "FrontEnd masters/Practical AI Agent workflows/Agent fundamentals.md",
                 "mode": "source",
                 "source": false
@@ -174,7 +36,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -322,18 +184,22 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "bf56708671e5e0e5",
+  "active": "92675a601552cacc",
   "lastOpenFiles": [
-    "file:/Users/nxf55111/Downloads/package/README.md",
-    "FrontEnd masters/Practical AI Agent workflows/Agent fundamentals.md",
-    "FrontEnd masters/Practical AI Agent workflows",
+    "Docs/Tanstack Start.md",
+    "Complete React Course.md",
+    "Learn React.md",
     "FrontEnd masters/Next.js Fundamentals/Next.js Fundamentals.md",
-    "FrontEnd masters/Fullstack for frontend developers V3/3. Servers.md",
+    "FrontEnd masters/Javascript the Hard Parts, v3/Callbacks & Higher order functions.md",
+    "FrontEnd masters/Claude Code/Claude Code.md",
     "FrontEnd masters/Fullstack for frontend developers V3/10.Realtime & Databases.md",
+    "FrontEnd masters/Practical AI Agent workflows/Agent fundamentals.md",
+    "file:/Users/nxf55111/Downloads/package/README.md",
+    "FrontEnd masters/Practical AI Agent workflows",
+    "FrontEnd masters/Fullstack for frontend developers V3/3. Servers.md",
     "FrontEnd masters/Fullstack for frontend developers V3/1. Introduction.md",
     "FrontEnd masters/Fullstack for frontend developers V3/9. Continuous integration & Deployment.md",
     "FrontEnd masters/Fullstack for frontend developers V3/10. Realtimes & Databases",
-    "FrontEnd masters/Claude Code/Claude Code.md",
     "FrontEnd masters/Fullstack for frontend developers V3/Useful.md",
     "FrontEnd masters/Fullstack for frontend developers V3/2. Command Line.md",
     "FrontEnd masters/Fullstack for frontend developers V3/8. Security.md",
@@ -342,7 +208,6 @@
     "FrontEnd masters/Fullstack for frontend developers V3/6. Application setup.md",
     "FrontEnd masters/Fullstack for frontend developers V3/5. Internet.md",
     "FrontEnd masters/Javascript the Hard Parts, v3/Principles of javascript.md",
-    "FrontEnd masters/Javascript the Hard Parts, v3/Callbacks & Higher order functions.md",
     "FrontEnd masters/Javascript the Hard Parts, v3/Terminology.md",
     "FrontEnd masters/Javascript the Hard Parts, v3",
     "FrontEnd masters/Frontend system design/Frontend System Design.md",
@@ -353,12 +218,9 @@
     "Udemy/Udemy -- Unit testing for Typescript & NodeJS Developers with Jest.md",
     "Articles/Concurrency.md",
     "FrontEnd masters/The last algorithms course you'll need/Introduction.md",
-    "Learn React.md",
     "FrontEnd masters/Next.js Fundamentals",
     "FrontEnd masters/The last algorithms course you'll need",
-    "Udemy/Udemy--Linux.md",
     "FrontEnd masters",
-    "Udemy/Udemy--Mastering Typescript.md",
     "Articles"
   ]
 }
